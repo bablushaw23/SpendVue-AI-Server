@@ -1,10 +1,7 @@
 package com.spendvue.dto;
 
-import com.fasterxml.jackson.annotation.JsonProperty;
-
 public class GoogleLoginRequest {
     
-    @JsonProperty("id_token")
     private String idToken;
     
     public GoogleLoginRequest() {

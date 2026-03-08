@@ -5,3 +5,4 @@ temp_maven
 run.bat
 .settings
 .idea
+run-foreground.bat
