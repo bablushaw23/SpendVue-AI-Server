@@ -1,0 +1,35 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: SpendVue-AI-Server
+  datasource:
+    url: jdbc:h2:mem:spendvue;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: 
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+        format_sql: true
+    show-sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:BPSd9y5gvX99ug+yKeAjBKpAx4GucOeB9W88XNOL3OI=}
+    expiration-ms: 2592000000  # 30 days
+  google:
+    client-ids: 1052544216284-go4jl2sg5p2fg1o6n06uphni4nsntied.apps.googleusercontent.com,1052544216284-1r55j0f76j5tal80hcivl3ngkg38ruto.apps.googleusercontent.com,1052544216284-9jiffltv576t9dgmd9147k7ogn29ssuk.apps.googleusercontent.com
+
+logging:
+  level:
+    com.spendvue: DEBUG
+    org.springframework.security: DEBUG
